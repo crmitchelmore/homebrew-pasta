@@ -1,6 +1,6 @@
 # Homebrew Tap for Pasta
 
-This is the official [Homebrew](https://brew.sh/) tap for [Pasta](https://pasta-app.com), a blazing-fast clipboard history manager for macOS.
+This is the official [Homebrew](https://brew.sh/) tap for [Pasta](https://pasta.thinkplay.chatgpt.site), a blazing-fast clipboard history manager for macOS.
 
 ## Installation
 
@@ -31,4 +31,4 @@ Pasta is a local-first clipboard history manager that keeps your clipboard histo
 - 🔒 100% local - your data never leaves your Mac
 - 🎨 Native macOS design
 
-Learn more at [pasta-app.com](https://pasta-app.com) or view the [source code](https://github.com/crmitchelmore/pasta).
+Learn more at [pasta.thinkplay.chatgpt.site](https://pasta.thinkplay.chatgpt.site) or view the [source code](https://github.com/crmitchelmore/pasta).
