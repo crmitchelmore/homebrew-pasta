@@ -8,7 +8,7 @@ cask "pasta" do
   url "https://github.com/crmitchelmore/pasta/releases/download/v#{version}/Pasta-#{version}-#{arch}.dmg"
   name "Pasta"
   desc "Blazing-fast, local-first clipboard history manager for macOS"
-  homepage "https://pasta-app.com"
+  homepage "https://pasta.thinkplay.chatgpt.site"
 
   livecheck do
     url :url
