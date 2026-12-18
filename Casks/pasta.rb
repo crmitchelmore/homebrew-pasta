@@ -1,9 +1,9 @@
 cask "pasta" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "1.12.0"
-  sha256 arm:   "f8b34601d8cfe7c5a3a38cec48f49bc01cbb10c784d7dda165f42ee67fdda45d",
-         intel: "323231f5b7ddfdaa0c88d8dbe09466454b35ecbf70c4b887cc9574bd7a938593"
+  version "1.12.1"
+  sha256 arm:   "ab77ee105f796c5ce700aa87399e67e376e4174ac58c44b1cb7b6c8bae560268",
+         intel: "019e5c865810d44904470031854e9f45125deebca110d647c9b1ad3948757fe6"
 
   url "https://github.com/crmitchelmore/pasta/releases/download/v#{version}/Pasta-#{version}-#{arch}.dmg"
   name "Pasta"
